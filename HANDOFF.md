@@ -1,7 +1,7 @@
 ---
 handoff_version: "1"
 status: "COMPLETE"
-updated_at: "2026-11-29T13:32:04+0800"
+updated_at: "2026-11-29T13:51:41+0800"
 work_unit_id: "AHP-CONTENT-003"
 phase: "cn-demo-published"
 owner: "none"
@@ -18,7 +18,7 @@ acceptance: "Met on 2026-11-28: the Chinese demo is published on 掘金 (https:/
 blocked_by: "none"
 running_processes: "none"
 external_responsibilities: "user: report the 安全客 review outcome and publish 知乎; upstream: awesome-list PR #36 and #151"
-last_verified_at: "2026-11-29T13:32:04+0800"
+last_verified_at: "2026-11-29T13:51:41+0800"
 last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs sync --check"
 ---
 # HANDOFF — Agent Handoff Protocol
@@ -67,7 +67,7 @@ last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs s
 - 2026-11-25 · `AHP-CONTENT-002`: wrote `docs/agent-memory-attack-surface.md` (3315 Chinese characters, seven sections) for the security audience. First review by `deepseek/deepseek-flash`: verdict `fix-first`, ten findings. A diff-scoped re-review then found two of them still partial (a false assumption count in the sentence F8 was meant to fix, and a 19-vs-20 split left half-done — the stale 20 had already reached the 知乎 publish copies). Both are fixed; notes in `docs/reviews/2026-11-25-deepseek-flash.md` and `docs/reviews/2026-11-25-deepseek-flash-recheck.md`.
 - 2026-11-25 · Review triage closed two regressions and two false claims: the `docs`-is-a-file crash in `buildContext`, and the "三类真实发生过的失败" claim that cited files without that class. The war story's 22/15 numbers are now labelled a v0.1.0 snapshot (the published copies stay as they were).
 ## 2. Exact pause point
-- Nothing is half-written. The Chinese demo is live on 掘金 and CSDN; the security article is live on CSDN, its 掘金 copy is still `status 0`, and 安全客 is `待审核`.
+- Nothing is half-written. The Chinese demo is live on 掘金 and CSDN; the security article is live on CSDN **and on 掘金** (passed review 2026-11-28), and 安全客 is `待审核`.
 - **Published and verified**: 掘金 `7712966444408995874` (status 1, page renders the CTA) and CSDN `171526305` (1 table, the seven-file table). Both carry the assessment CTA.
 - **The duplicate CSDN draft was deleted** (2026-11-28); `草稿箱` is 0. Do not re-import the article to edit it — that is how the draft was created. The live copy is `171526305`.
 - **安全客**: still pending; if it passes, the security article has been on CSDN since 2026-11-28, so it can only be a 转载 or a withdrawal.
