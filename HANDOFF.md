@@ -1,7 +1,7 @@
 ---
 handoff_version: "1"
 status: "COMPLETE"
-updated_at: "2026-11-29T13:56:00+0800"
+updated_at: "2026-11-29T14:00:29+0800"
 work_unit_id: "AHP-CONTENT-003"
 phase: "cn-demo-published"
 owner: "none"
@@ -18,7 +18,7 @@ acceptance: "Met on 2026-11-28: the Chinese demo is published on 掘金 (https:/
 blocked_by: "none"
 running_processes: "none"
 external_responsibilities: "user: report the 安全客 review outcome and publish 知乎; upstream: awesome-list PR #36 and #151"
-last_verified_at: "2026-11-29T13:56:00+0800"
+last_verified_at: "2026-11-29T14:00:29+0800"
 last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs sync --check"
 ---
 # HANDOFF — Agent Handoff Protocol
@@ -109,7 +109,7 @@ last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs s
 - Tags are not applied by clicking a list item in some editors (dev.to, CSDN): the click must land on an autocomplete suggestion. Otherwise the platform silently picks its own tag — CSDN chose `arcgis` for an article about agent memory.
 - **The npm page is a snapshot, and external pages link to it.** A README claim edited after `v0.1.1` will not appear on npm until the next patch release; a page that cites the npm description then contradicts it. Re-check on the next release using the diff commands in §4 item 4b.
 ## 6. Last verification
-- 2026-11-29 · Afternoon sweep (remaining channels): 掘金 demo/war story 0 comments each, security article 0 comments + its first like; CSDN demo 215 reads (was 3), security 215 reads / 3 likes / 5 bookmarks (was 16), war story 318 (was 316) — no comments anywhere; Discussion #1 still 0, PR #36/#151 untouched. Reddit, LinkedIn, 先知, 安全客 stay user-browser items.
+- 2026-11-29 · Afternoon sweep (remaining channels): 掘金 demo/war story 0 comments each, security article 0 comments + its first like; CSDN demo 215 reads (was 3), security 215 reads / 3 likes / 5 bookmarks (was 16), war story 318 (was 316) — no comments anywhere; Discussion #1 still 0, PR #36/#151 untouched. User-verified the rest: Reddit 0 comments, LinkedIn 0, 安全客 still `待审核`; the 先知 row is removed from the published list (submission stays deleted) and sweep item 6 now covers 安全客 only. The 2026-11-29 sweep is fully closed.
 - 2026-11-29 · CI failure reproduced before the fix: local shallow clone (`git clone --depth=1` + checkout of `2de96e1`) → `git log -1 --format='%h %cI' -- HANDOFF.md` returned `2de96e1` (which does not touch HANDOFF.md, day 2026-11-29) — the shallow boundary cannot be path-filtered. After the fix, the same setup returns WARN. `npm test` 28/28 (20 negative fixtures); committed-tree `check` 12 PASS / 0 FAIL; `sync --check` in sync. CI on this commit runs `fetch-depth: 0`; watch the run for the fix commit.
 - 2026-11-29 · dev.to replies posted and verified through the API: war story 26 nodes (`3n1o4` under `3mnn6`, `3n1o6` under `3n1if`), demo 2 nodes (`3n1o3` under `3mpj0`), security 2 unchanged. All three replies posted as `willcheah` through the logged-in browser session.
 - 2026-11-28 · Takeover sweep: 掘金 `7712783067996291112` returned 200 and the page renders the title, the `假绿门禁` heading and the CTA — the security article **passed review**; demo `7712966444408995874` and war story `7711934164547141659` both 0 comments. dev.to: war story 22 comment nodes = 11 external + 11 replies (last external `3mlm2` already answered by `3mnah`), security 2 (1 + our reply), demo 0 — nothing new. GitHub: Discussion #1 0 comments, PR #36 and #151 OPEN with no maintainer activity. CSDN (via scrape; the IAB and curl are blocked): demo 3 reads, security 16 reads, war story 316 reads (was 289), no comments anywhere. Reddit, LinkedIn, 先知, 安全客 stay behind login walls or time out from this environment — user-browser items, states unchanged.

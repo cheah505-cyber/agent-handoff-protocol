@@ -129,6 +129,12 @@ AHP is a repo-local, machine-checkable handoff protocol for AI coding agents. It
 - **Learned (same reader, second ask):** gimalay's two comments form one thread — `3mhg4` asked for cross-file single-sourcing, `3mpj0` asked for in-file rendering. The v0.2 candidate now covers both, still credited to him.
 - **Next:** the sweep remains the only required work until 2026-12-05.
 
+### 2026-11-29 · Sweep closed: the user-browser items came back clean `#result-external-signal`
+
+- **Did:** The user verified the four channels this environment cannot reach: Reddit and LinkedIn have no comments, 安全客 is still `待审核`, and the 先知 submission stays deleted — its row is removed from the published list and the sweep's pending-review item now covers 安全客 only. With the morning's dev.to replies and the afternoon's 掘金/CSDN/GitHub check, the 2026-11-29 sweep is fully closed.
+- **Learned (trim dead rows):** a channel that is rejected-and-deleted kept surfacing as a sweep item two days after the fact; the pending list should name only live threads, and removals should happen the day the state changes.
+- **Next:** the only open external thread is 安全客 (转载 or withdraw if it passes); everything else waits for the 2026-12-05 checkpoint.
+
 ### 2026-11-29 · The verifier hit its own shallow-clone blind spot `#result-ci-shallow`
 
 - **Did:** Diagnosed CI run `46228512017` (docs-only push `2de96e1`, `FAIL GIT_STATE updated_at=2026-11-28 does not match its commit day=2026-11-29`) and fixed it: the gate now detects `.git/shallow` and returns WARN ("commit-date check skipped") instead of comparing the wrong commit; the workflow pins `fetch-depth: 0` so CI keeps the strict day check. Negative fixture added; suite 28 / 20.

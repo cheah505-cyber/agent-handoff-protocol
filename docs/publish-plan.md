@@ -34,7 +34,7 @@
 
 **每天开工先跑一遍（全手动，不设自动任务）：**
 
-0b. **CSDN 安全文章** — https://blog.csdn.net/WillCheah/article/details/171523055 底部评论区；掘金的 `7712783067996291112` 过审后再看。
+0b. **CSDN 安全文章** — https://blog.csdn.net/WillCheah/article/details/171523055 底部评论区；掘金版已过审（`7712783067996291112`），评论区一并看。
 0c. **中文演示** — 掘金 https://juejin.cn/post/7712966444408995874 、CSDN https://blog.csdn.net/WillCheah/article/details/171526305 的评论区。
 1. **dev.to × 3** — 数字涨了再去看内容，只回没回过的：
 
@@ -51,7 +51,7 @@ curl -s "https://dev.to/api/comments?a_id=5124228" | jq length   # 10 分钟演�
 3. **掘金** — `juejin.cn/post/7711934164547141659` 底部评论区（当前 0）。
 4. **CSDN** — `blog.csdn.net/WillCheah/article/details/171375930` 底部（当前 0 评论 / 289 阅读），顺带看阅读增长。
 5. **LinkedIn** — 通知角标，有评论会进通知。
-6. **两个待审渠道** — 先知 `xz.aliyun.com/account/articles`、安全客 `anquanke.com/contribute/manager`。任一过审立刻连锁：改先知正文（HANDOFF §5）→ CSDN 按转载发（§7.4）→ 记录 URL。
+6. **待审渠道** — 只剩安全客 `anquanke.com/contribute/manager`（先知已由用户撤稿，条目移除）。若过审：文章已在 CSDN/掘金，只能按转载处理或撤稿（HANDOFF §4 第 1 条）。
 7. **GitHub** — Discussion #1（免费评估申请）、PR `#36`、PR `#151`；有申请就排进 `publish/assessment-offer.md` 的前三个名额。
 7. **收尾** — 回复后把回复 id 与要点记进 `PROJECT.md` 的 `#result-external-signal`，再提交。
 
@@ -69,8 +69,7 @@ curl -s "https://dev.to/api/comments?a_id=5124228" | jq length   # 10 分钟演�
 | CSDN | ✅ 已发布 | 中文 | https://blog.csdn.net/WillCheah/article/details/171375930 |
 | 博客园 | ⛔ 放弃 | 中文 | 未开通博客，开通需个人信息 + 审核；已换 CSDN |
 | 即刻 | ⛔ 未登录 | 中文 | 需 App 扫码 |
-| 先知（安全文章） | ❌ 未过审 | 中文 | 用户已删除投稿，不再发 |
-| 安全客（安全文章） | 🟡 待审核 | 中文 | 已提交 2026-11-26 08:12:48；CSDN 已先发，若过审只能按转载处理或撤稿 |
+| 安全客（安全文章） | 🟡 待审核 | 中文 | 已提交 2026-11-26 08:12:48；CSDN/掘金均已先发，若过审只能按转载处理或撤稿 |
 | CSDN（安全文章） | ✅ 已发布 | 中文 | https://blog.csdn.net/WillCheah/article/details/171523055 （2026-11-28，标签 `网络安全`，2 篇总数、无重复） |
 | 掘金（安全文章） | ✅ 已发布 | 中文 | https://juejin.cn/post/7712783067996291112 （2026-11-28 过审上线，0 评论，CTA 渲染） |
 | 掘金（演示） | ✅ 已发布 | 中文 | https://juejin.cn/post/7712966444408995874 （`status 1`，0 阅读） |
