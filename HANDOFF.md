@@ -1,7 +1,7 @@
 ---
 handoff_version: "1"
 status: "COMPLETE"
-updated_at: "2026-11-28T07:51:03+0800"
+updated_at: "2026-11-29T13:22:47+0800"
 work_unit_id: "AHP-CONTENT-003"
 phase: "cn-demo-published"
 owner: "none"
@@ -18,7 +18,7 @@ acceptance: "Met on 2026-11-28: the Chinese demo is published on 掘金 (https:/
 blocked_by: "none"
 running_processes: "none"
 external_responsibilities: "user: report the 安全客 review outcome and publish 知乎; upstream: awesome-list PR #36 and #151"
-last_verified_at: "2026-11-28T07:51:03+0800"
+last_verified_at: "2026-11-29T13:22:47+0800"
 last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs sync --check"
 ---
 # HANDOFF — Agent Handoff Protocol
@@ -31,6 +31,7 @@ last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs s
 - **For the next agent**: read `AGENTS.md` → `INDEX.md` → `PROJECT.md` → this file. This unit is COMPLETE; open a new one rather than resuming it. The next dated checkpoint is **2026-12-05**.
 ## 1. Last completed
 > Entries are newest-first and written on their date: names, counts, channel states and tenses describe that moment, not today. The present is §0 and §2.
+- 2026-11-29 · Replied to all three new dev.to comments: `3mpj0` (gimalay, demo) → `3n1o3`; `3mnn6` (ascendra, war story) → `3n1o4`; `3n1if` (halfcycle, war story) → `3n1o6`. The two technical answers carried two reader proposals into the repo: §0/§3 rendering as `docs/v0.2-candidates.md` §4, the cold-read drill as a proposal section in `docs/cold-reads.md`. Posted as `willcheah` through the logged-in browser; API verified (war story 26, demo 2, security 2 nodes).
 - 2026-11-28 · Deleted the duplicate CSDN draft of the Chinese demo (`草稿箱(0)`, published stays 3). Added a cover for the demo: `publish/demo.zh.cover.svg` plus a rendered `.png`, with a desktop copy. Done at the user's request; no new unit.
 - 2026-11-28 · **`AHP-CONTENT-003` published**: the Chinese demo is live on 掘金 (https://juejin.cn/post/7712966444408995874, `status 1`) and CSDN (https://blog.csdn.net/WillCheah/article/details/171526305). Both pages show the intro, the `制造一处矛盾` sentinel and the assessment CTA; CSDN shows 1 table. 掘金 rejected the first summary at 42 chars with `摘要不满足最低50字的要求`, so it was raised to 66 and published. CSDN required a WeChat QR confirmation; after the scan the article went live. CSDN's first import (with the H1) left a draft at 07:19:08; the published copy is the second import at 07:20:28, so the management page is `全部(3) / 已发布(3)` plus `草稿箱(1)` — the draft is the same article, not a second published copy.
 - 2026-11-28 · Started `AHP-CONTENT-003`: wrote `publish/demo.zh.md`, the Chinese version of the 10-minute demo, and re-ran every command against `agent-handoff-cli@0.1.1` in an empty directory. `init` + `check` → 11 PASS / 1 SKIP; breaking `current_file` against §3 → `FAIL HANDOFF_BODY current_file=src/auth.ts contradicts section 3 ("none")`; `ACTIVE` without a lease → `FAIL LEASE ACTIVE requires a lease_until timestamp`; fixing either returns to green. Task card in `tasks/AHP-CONTENT-003.md`. Publishing waits for the user's read.
@@ -107,6 +108,7 @@ last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs s
 - Tags are not applied by clicking a list item in some editors (dev.to, CSDN): the click must land on an autocomplete suggestion. Otherwise the platform silently picks its own tag — CSDN chose `arcgis` for an article about agent memory.
 - **The npm page is a snapshot, and external pages link to it.** A README claim edited after `v0.1.1` will not appear on npm until the next patch release; a page that cites the npm description then contradicts it. Re-check on the next release using the diff commands in §4 item 4b.
 ## 6. Last verification
+- 2026-11-29 · dev.to replies posted and verified through the API: war story 26 nodes (`3n1o4` under `3mnn6`, `3n1o6` under `3n1if`), demo 2 nodes (`3n1o3` under `3mpj0`), security 2 unchanged. All three replies posted as `willcheah` through the logged-in browser session.
 - 2026-11-28 · Takeover sweep: 掘金 `7712783067996291112` returned 200 and the page renders the title, the `假绿门禁` heading and the CTA — the security article **passed review**; demo `7712966444408995874` and war story `7711934164547141659` both 0 comments. dev.to: war story 22 comment nodes = 11 external + 11 replies (last external `3mlm2` already answered by `3mnah`), security 2 (1 + our reply), demo 0 — nothing new. GitHub: Discussion #1 0 comments, PR #36 and #151 OPEN with no maintainer activity. CSDN (via scrape; the IAB and curl are blocked): demo 3 reads, security 16 reads, war story 316 reads (was 289), no comments anywhere. Reddit, LinkedIn, 先知, 安全客 stay behind login walls or time out from this environment — user-browser items, states unchanged.
 - 2026-11-28 · Chinese demo: 掘金 `7712966444408995874` (`status 1`) and CSDN `171526305`; both pages render the intro, `制造一处矛盾` and the assessment CTA. 掘金 required a 66-character summary (42 was refused), CSDN required a WeChat QR scan. CSDN management: `全部(3) / 已发布(3)` after the duplicate draft was deleted (it had been `草稿箱(1)`).
 - 2026-11-28 · Chinese demo draft: `npx agent-handoff-cli init demo` → 7 files; `check` → 11 PASS / 1 SKIP with exit 0. Broken `current_file` → `FAIL HANDOFF_BODY current_file=src/auth.ts contradicts section 3 ("none")`; `status: ACTIVE` without a lease → `FAIL LEASE ACTIVE requires a lease_until timestamp`; both revert to green. Draft at `publish/demo.zh.md`.

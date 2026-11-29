@@ -122,6 +122,13 @@ AHP is a repo-local, machine-checkable handoff protocol for AI coding agents. It
 - **Learned (environment reach):** from this machine, 掘金 public pages and dev.to API are readable, but CSDN blocks both curl (521) and the in-app browser (navigation timeout) — firecrawl scrape is the working path. Reddit never hydrates its comment tree without login, and 先知, 安全客 and LinkedIn sit behind login walls. The sweep's user-browser items stay with the user.
 - **Next:** the sweep is the only required work until the 2026-12-05 checkpoint; 安全客's outcome (转载 or withdraw) and the PR replies are the remaining external threads.
 
+### 2026-11-29 · Three dev.to replies `#result-external-signal`
+
+- **Did:** Answered the three new comments found by the sweep: gimalay's demo comment (`3mpj0` → reply `3n1o3`, frontmatter restatements are §0 and §3, §3 rendering recorded as `docs/v0.2-candidates.md` §4), ascendra's cold-read-fixture question (`3mnn6` → reply `3n1o4`, no planted fixture exists, drill noted with its two costs in `docs/cold-reads.md`), and halfcycle's acknowledgment (`3n1if` → reply `3n1o6`, one line). Posted through the logged-in browser session as `willcheah`; counts verified via the API (war story 26 nodes, demo 2, security 2).
+- **Learned (framework forms):** dev.to's reply textarea must be filled through real input events — setting `.value` and dispatching `input` looked filled but Submit did nothing; Playwright's `fill()` works. A silent no-op on Submit is the same class as 掘金's toast-on-short-summary.
+- **Learned (same reader, second ask):** gimalay's two comments form one thread — `3mhg4` asked for cross-file single-sourcing, `3mpj0` asked for in-file rendering. The v0.2 candidate now covers both, still credited to him.
+- **Next:** the sweep remains the only required work until 2026-12-05.
+
 ### 2026-11-26 · Drift check against the original plan `#result-drift-check`
 
 - **Did:** Measured the project against `docs/open-source-report.md` §4.4 (a 30-hour box, 4 of them for distribution) and §11 (week 3–4 acceptance).
