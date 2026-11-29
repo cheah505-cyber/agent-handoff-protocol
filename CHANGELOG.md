@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `GIT_STATE` no longer fails on a shallow clone. In a depth-1 checkout (GitHub Actions' default) the boundary commit has no parent, so `git log -- HANDOFF.md` returns HEAD whatever the path, and the commit-day check compared the wrong commit: a docs-only push failed CI on 2026-11-29 while the same tree passed locally. The gate now detects the shallow marker and reports WARN ("commit-date check skipped") instead of a verdict it cannot reach, and the workflow pins `fetch-depth: 0` so CI keeps the strict check. New negative fixture reproduces the failure. 28 tests.
+
 ## v0.1.1 — 2026-11-26
 
 Published to npm as **`agent-handoff-cli`** — the unscoped name `agent-handoff-protocol` belongs to a different project.

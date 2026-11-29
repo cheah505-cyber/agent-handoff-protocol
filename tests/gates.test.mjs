@@ -266,6 +266,29 @@ test("GIT_STATE rejects a commit-day mismatch", () => {
   }
 });
 
+test("GIT_STATE defers the commit-day check in a shallow clone", () => {
+  const yesterday = new Date(Date.now() - 86_400_000);
+  const root = makeProject({
+    git: true,
+    handoff: {
+      updatedAt: localIso(yesterday),
+      lastVerifiedAt: localIso(yesterday),
+      section6Date: localDate(yesterday),
+    },
+  });
+  try {
+    // Reproduce the CI failure: a depth-1 checkout whose boundary commit did
+    // not touch HANDOFF.md made `git log -- HANDOFF.md` return that commit,
+    // and the day check compared it against the stale stamp.
+    gitRun(root, ["commit", "-q", "--allow-empty", "-m", "not a handoff commit"]);
+    const head = gitRun(root, ["rev-parse", "HEAD"]);
+    fs.writeFileSync(path.join(root, ".git", "shallow"), `${head}\n`, "utf8");
+    assert.equal(gate(report(root), "GIT_STATE").status, "WARN");
+  } finally {
+    cleanup(root);
+  }
+});
+
 test("sync check detects and repairs a stale block", () => {
   const root = makeProject();
   try {

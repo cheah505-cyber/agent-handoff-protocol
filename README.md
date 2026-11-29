@@ -138,7 +138,7 @@ lib/gates.mjs        the 12 read-only gates
 lib/sync.mjs         derived status block
 lib/init.mjs         project scaffold
 templates/           copied into new projects
-tests/               27 tests, 19 of them negative fixtures
+tests/               28 tests, 20 of them negative fixtures
 docs/                design, limits, security, cases, write-ups, demo
 memory/              this repository's own lessons
 ```

@@ -138,7 +138,7 @@ lib/gates.mjs        12 条门禁
 lib/sync.mjs         派生状态块
 lib/init.mjs         模板脚手架
 templates/           复制到新项目的模板
-tests/               27 个测试，其中 19 个负向夹具
+tests/               28 个测试，其中 20 个负向夹具
 docs/                设计、限制、安全、案例、开源报告、复盘文章、评估清单、演示记录
 memory/              本仓库自己的教训库
 ```

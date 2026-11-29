@@ -129,6 +129,13 @@ AHP is a repo-local, machine-checkable handoff protocol for AI coding agents. It
 - **Learned (same reader, second ask):** gimalay's two comments form one thread — `3mhg4` asked for cross-file single-sourcing, `3mpj0` asked for in-file rendering. The v0.2 candidate now covers both, still credited to him.
 - **Next:** the sweep remains the only required work until 2026-12-05.
 
+### 2026-11-29 · The verifier hit its own shallow-clone blind spot `#result-ci-shallow`
+
+- **Did:** Diagnosed CI run `46228512017` (docs-only push `2de96e1`, `FAIL GIT_STATE updated_at=2026-11-28 does not match its commit day=2026-11-29`) and fixed it: the gate now detects `.git/shallow` and returns WARN ("commit-date check skipped") instead of comparing the wrong commit; the workflow pins `fetch-depth: 0` so CI keeps the strict day check. Negative fixture added; suite 28 / 20.
+- **Learned (boundary commits cannot be path-filtered):** in a shallow clone `git log -- <path>` returns the boundary commit regardless of path — it has no parent to diff against, so the gate was comparing HEAD's day against a stamp HEAD never carried. The same tree passed locally because full history path-filters correctly. This is the same bug class the self-assessment caught: the verifier asserting a comparison it never made.
+- **Learned (the gate needed CI to expose it):** every earlier green run had touched HANDOFF.md, so the boundary commit happened to be the right commit. The first docs-only push revealed it. The gate's own negative fixture now pins this shape.
+- **Next:** watch the CI run on the fix commit; published articles still carry the "27 tests" snapshot (per §5, do not silently align — update on the next published edit).
+
 ### 2026-11-26 · Drift check against the original plan `#result-drift-check`
 
 - **Did:** Measured the project against `docs/open-source-report.md` §4.4 (a 30-hour box, 4 of them for distribution) and §11 (week 3–4 acceptance).
