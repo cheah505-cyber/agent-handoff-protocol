@@ -6,7 +6,7 @@ AHP is a repo-local, machine-checkable handoff protocol for AI coding agents. It
 
 <!-- AHP:STATUS:START -->
 - Phase: cn-demo-published
-- Next: No work is required for AHP-CONTENT-003. The Chinese demo is live on 掘金 (https://juejin.cn/post/7712966444408995874) and CSDN (https://blog.csdn.net/WillCheah/article/details/171526305). The next dated checkpoint is 2026-12-05: review reads, comments, issues and assessment requests before starting anything new. Until then only the daily sweep and external replies. 安全客 (if it passes, 转载 or withdraw), PR #36/#151 and Discussion #1 remain external; the 掘金 security article passed review on 2026-11-28 (https://juejin.cn/post/7712783067996291112).
+- Next: No work is required for AHP-CONTENT-003. The Chinese demo is live on 掘金 (https://juejin.cn/post/7712966444408995874) and CSDN (https://blog.csdn.net/WillCheah/article/details/171526305). The next dated checkpoint is 2026-12-05: review reads, comments, issues and assessment requests before starting anything new. Until then only the daily sweep and external replies. 安全客 (if it passes, 转载 or withdraw), PR #36/#151 and Discussion #1 remain external; the 掘金 security article passed review on 2026-11-28 (https://juejin.cn/post/7712783067996291112). When a new unit opens, trim HANDOFF.md first — it is past its 20 KB trigger (see §5).
 <!-- AHP:STATUS:END -->
 
 ## Decisions

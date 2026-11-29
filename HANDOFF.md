@@ -1,7 +1,7 @@
 ---
 handoff_version: "1"
 status: "COMPLETE"
-updated_at: "2026-11-29T14:00:29+0800"
+updated_at: "2026-11-29T14:02:38+0800"
 work_unit_id: "AHP-CONTENT-003"
 phase: "cn-demo-published"
 owner: "none"
@@ -9,16 +9,16 @@ session_id: "none"
 active_branch: "master"
 started_at: "2026-11-28T07:07:06+08:00"
 lease_until: "none"
-touched_paths: "docs/agent-memory-attack-surface.md;docs/agent-memory-attack-surface.en.md;docs/self-assessment.md;docs/publish-plan.md;docs/limits.md;docs/war-story.md;docs/war-story.en.md;docs/memory-security-checklist.md;docs/memory-security-checklist.en.md;docs/reviews/2026-11-25-deepseek-flash.md;docs/reviews/2026-11-25-deepseek-flash-recheck.md;publish/agent-memory-attack-surface.md;publish/agent-memory-attack-surface.en.md;publish/agent-memory-attack-surface.meta.md;publish/agent-memory-attack-surface.cover.svg;publish/agent-memory-attack-surface.cover.png;publish/hns-pitch.md;publish/hns-outline.md;publish/war-story.zhihu.md;publish/war-story.zhihu.flat.md;publish/war-story.zhihu.html;publish/war-story.zhihu.flat.html;lib/gates.mjs;lib/config.mjs;tests/gates.test.mjs;templates/AGENTS.md;templates/ahp.config.json;SPEC.md;README.md;README.zh-CN.md;CHANGELOG.md;INDEX.md;PROJECT.md;HANDOFF.md;publish/demo.zh.md;tasks/AHP-CONTENT-003.md;publish/demo.zh.cover.svg;publish/demo.zh.cover.png;docs/cold-reads.md;docs/v0.2-candidates.md"
+touched_paths: "docs/agent-memory-attack-surface.md;docs/agent-memory-attack-surface.en.md;docs/self-assessment.md;docs/publish-plan.md;docs/limits.md;docs/war-story.md;docs/war-story.en.md;docs/memory-security-checklist.md;docs/memory-security-checklist.en.md;docs/reviews/2026-11-25-deepseek-flash.md;docs/reviews/2026-11-25-deepseek-flash-recheck.md;publish/agent-memory-attack-surface.md;publish/agent-memory-attack-surface.en.md;publish/agent-memory-attack-surface.meta.md;publish/agent-memory-attack-surface.cover.svg;publish/agent-memory-attack-surface.cover.png;publish/hns-pitch.md;publish/hns-outline.md;publish/war-story.zhihu.md;publish/war-story.zhihu.flat.md;publish/war-story.zhihu.html;publish/war-story.zhihu.flat.html;lib/gates.mjs;lib/config.mjs;tests/gates.test.mjs;templates/AGENTS.md;templates/ahp.config.json;SPEC.md;README.md;README.zh-CN.md;CHANGELOG.md;INDEX.md;PROJECT.md;HANDOFF.md;publish/demo.zh.md;tasks/AHP-CONTENT-003.md;publish/demo.zh.cover.svg;publish/demo.zh.cover.png;docs/cold-reads.md;docs/v0.2-candidates.md;.github/workflows/check.yml"
 current_file: "none"
 next_action_file: "docs/publish-plan.md"
 next_action_anchor: "## 留言维护"
-next_action: "No work is required for AHP-CONTENT-003. The Chinese demo is live on 掘金 (https://juejin.cn/post/7712966444408995874) and CSDN (https://blog.csdn.net/WillCheah/article/details/171526305). The next dated checkpoint is 2026-12-05: review reads, comments, issues and assessment requests before starting anything new. Until then only the daily sweep and external replies. 安全客 (if it passes, 转载 or withdraw), PR #36/#151 and Discussion #1 remain external; the 掘金 security article passed review on 2026-11-28 (https://juejin.cn/post/7712783067996291112)."
+next_action: "No work is required for AHP-CONTENT-003. The Chinese demo is live on 掘金 (https://juejin.cn/post/7712966444408995874) and CSDN (https://blog.csdn.net/WillCheah/article/details/171526305). The next dated checkpoint is 2026-12-05: review reads, comments, issues and assessment requests before starting anything new. Until then only the daily sweep and external replies. 安全客 (if it passes, 转载 or withdraw), PR #36/#151 and Discussion #1 remain external; the 掘金 security article passed review on 2026-11-28 (https://juejin.cn/post/7712783067996291112). When a new unit opens, trim HANDOFF.md first — it is past its 20 KB trigger (see §5)."
 acceptance: "Met on 2026-11-28: the Chinese demo is published on 掘金 (https://juejin.cn/post/7712966444408995874) and CSDN (https://blog.csdn.net/WillCheah/article/details/171526305); both render the intro, the 制造一处矛盾 sentinel and the assessment CTA. CSDN shows 3 published articles and 0 drafts after the duplicate was deleted. `npm test` 27/27; `node bin/ahp.mjs check` 0 FAIL; `node bin/ahp.mjs sync --check` passes."
 blocked_by: "none"
 running_processes: "none"
 external_responsibilities: "user: report the 安全客 review outcome and publish 知乎; upstream: awesome-list PR #36 and #151"
-last_verified_at: "2026-11-29T14:00:29+0800"
+last_verified_at: "2026-11-29T14:02:38+0800"
 last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs sync --check"
 ---
 # HANDOFF — Agent Handoff Protocol
@@ -68,13 +68,13 @@ last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs s
 - 2026-11-25 · Review triage closed two regressions and two false claims: the `docs`-is-a-file crash in `buildContext`, and the "三类真实发生过的失败" claim that cited files without that class. The war story's 22/15 numbers are now labelled a v0.1.0 snapshot (the published copies stay as they were).
 ## 2. Exact pause point
 - Nothing is half-written. The Chinese demo is live on 掘金 and CSDN; the security article is live on CSDN **and on 掘金** (passed review 2026-11-28), and 安全客 is `待审核`.
-- **Published and verified**: 掘金 `7712966444408995874` (status 1, page renders the CTA) and CSDN `171526305` (1 table, the seven-file table). Both carry the assessment CTA.
+- **Published and verified**: 掘金 `7712966444408995874` (status 1, page renders the CTA) and CSDN `171526305`; the security article on 掘金 `7712783067996291112` (first like) and CSDN `171523055` (215 reads / 3 likes / 5 bookmarks on 2026-11-29). All carry the assessment CTA.
 - **The duplicate CSDN draft was deleted** (2026-11-28); `草稿箱` is 0. Do not re-import the article to edit it — that is how the draft was created. The live copy is `171526305`.
 - **安全客**: still pending; if it passes, the security article has been on CSDN since 2026-11-28, so it can only be a 转载 or a withdrawal.
 - **掘金 security article passed review on 2026-11-28**: https://juejin.cn/post/7712783067996291112 is live, 0 comments, the assessment CTA renders. Recorded in the published list.
 - **English is live**: dev.to (war story, security article, demo), LinkedIn, r/LLMDevs. npm `agent-handoff-cli@0.1.1` is live.
 - **External**: PR #36/#151; Discussion #1 has no assessment request; 知乎 is the user's.
-- Suite 27 / 19 negative fixtures; `check` is 12 PASS / 0 FAIL; comment checking is manual and is item 0 in §4.
+- Suite 28 / 20 negative fixtures (the shallow-clone fixture added 2026-11-29); `check` is 12 PASS / 0 FAIL; comment checking is manual and is item 0 in §4.
 
 ## 3. Current working set
 - Current file: none.
@@ -108,6 +108,7 @@ last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs s
 - **A publish action can silently create a second article.** CSDN did exactly that when an edit went through the markdown importer. After every publish, check the article id and the article count in the management list, not just the success banner.
 - Tags are not applied by clicking a list item in some editors (dev.to, CSDN): the click must land on an autocomplete suggestion. Otherwise the platform silently picks its own tag — CSDN chose `arcgis` for an article about agent memory.
 - **The npm page is a snapshot, and external pages link to it.** A README claim edited after `v0.1.1` will not appear on npm until the next patch release; a page that cites the npm description then contradicts it. Re-check on the next release using the diff commands in §4 item 4b.
+- **`HANDOFF.md` has passed its trim trigger.** The self-audit set ~20 KB as the point where §1 history moves to `PROJECT.md`; the file is ~39 KB on 2026-11-29. Before opening a new unit, move release-era entries into `PROJECT.md` and keep §1 to what a takeover needs.
 ## 6. Last verification
 - 2026-11-29 · Afternoon sweep (remaining channels): 掘金 demo/war story 0 comments each, security article 0 comments + its first like; CSDN demo 215 reads (was 3), security 215 reads / 3 likes / 5 bookmarks (was 16), war story 318 (was 316) — no comments anywhere; Discussion #1 still 0, PR #36/#151 untouched. User-verified the rest: Reddit 0 comments, LinkedIn 0, 安全客 still `待审核`; the 先知 row is removed from the published list (submission stays deleted) and sweep item 6 now covers 安全客 only. The 2026-11-29 sweep is fully closed.
 - 2026-11-29 · CI failure reproduced before the fix: local shallow clone (`git clone --depth=1` + checkout of `2de96e1`) → `git log -1 --format='%h %cI' -- HANDOFF.md` returned `2de96e1` (which does not touch HANDOFF.md, day 2026-11-29) — the shallow boundary cannot be path-filtered. After the fix, the same setup returns WARN. `npm test` 28/28 (20 negative fixtures); committed-tree `check` 12 PASS / 0 FAIL; `sync --check` in sync. CI on this commit runs `fetch-depth: 0`; watch the run for the fix commit.
