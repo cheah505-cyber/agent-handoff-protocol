@@ -76,3 +76,14 @@ Commit read: <sha> · Reader: fresh context? · Files: the four core files
 ```
 
 Record the read even when the answer is "no contradictions": that is the evidence that the handoff was readable at that commit.
+
+## Proposed: a planted-contradiction drill
+
+Proposed by a reader in the war-story comments (`3mnn6`, 2026-11-28): keep one handoff that is known-contradictory and hand it to a fresh reader, to confirm the read still catches what the gates cannot. This would calibrate the reader. The four reads so far (8, 3, 5, 4 findings) all ran against live state, so they show the read finds real contradictions but say nothing about a planted one.
+
+Two costs are recorded against it:
+
+- A fixture handoff kept contradictory must be maintained as the protocol evolves, or it trains readers on a stale shape.
+- A planted contradiction announces its class; the real ones did not. v3's five findings were never recorded and the ledger writes `unknown` rather than a reconstruction — the honest gap is part of the evidence.
+
+Not scheduled. If it runs, it gets a `v<n>` row like any read, marked as a drill.
