@@ -55,3 +55,9 @@ If AHP is not installed, use `node <path-to-ahp>/bin/ahp.mjs` with the same argu
 | `BLOCKED` | Cannot proceed | `blocked_by` with evidence |
 | `COMPLETE` | The current unit is accepted | no owner/session/lease; no current file |
 | `MONITORING` | A background process is running | process/provider/target fields |
+
+## Runtime 边界(2026-11-29 起,所有 agent 遵守)
+
+- 本项目运行时与包管理器以项目实际声明为准;未声明时沿用已有锁文件对应的包管理器,禁止引入第二把锁文件。
+- 禁止 agent 写入运行时专属产物:`bun install` / `bun.lockb` / `Bun.*` / `bun:*` / `#!/usr/bin/env bun`。
+- Agent 进程自身的运行时(Bun/Node)不驻留项目。

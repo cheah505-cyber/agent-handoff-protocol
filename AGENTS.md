@@ -68,3 +68,9 @@ node bin/ahp.mjs init /tmp/demo  # scaffold a project
 | `BLOCKED` | Cannot proceed | `blocked_by` with evidence |
 | `COMPLETE` | The unit is accepted | no owner/session/lease; no current file |
 | `MONITORING` | A background process is running | a named process |
+
+## Runtime 边界补充(2026-11-29 起,多 agent 共存防护)
+
+- 本项目运行时 = Node(依赖无关、仅标准库,见上方既有约定);生成脚本的 shebang 仅 `#!/usr/bin/env node`。
+- 多 agent 污染防护:禁止 `bun install` / `bun.lockb` / `Bun.*` / `bun:*` API / `#!/usr/bin/env bun`;npm 是唯一包管理入口,禁止引入第二把锁文件。
+- Agent 自身运行时(omp=Bun 内嵌、DSH=系统 Node)只存在于 agent 进程内,不驻留本项目。
