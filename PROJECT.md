@@ -6,7 +6,7 @@ AHP is a repo-local, machine-checkable handoff protocol for AI coding agents. It
 
 <!-- AHP:STATUS:START -->
 - Phase: cn-demo-published
-- Next: No work is required for AHP-CONTENT-003. The Chinese demo is live on 掘金 (https://juejin.cn/post/7712966444408995874) and CSDN (https://blog.csdn.net/WillCheah/article/details/171526305). The next dated checkpoint is 2026-12-05: review reads, comments, issues and assessment requests before starting anything new. Until then only the daily sweep and external replies. 安全客 (if it passes, 转载 or withdraw), PR #36/#151 and Discussion #1 remain external; the 掘金 security article passed review on 2026-11-28 (https://juejin.cn/post/7712783067996291112). When a new unit opens, trim HANDOFF.md first — it is past its 20 KB trigger (see §5).
+- Next: No work is required for AHP-CONTENT-003. The Chinese demo is live on 掘金 (https://juejin.cn/post/7712966444408995874) and CSDN (https://blog.csdn.net/WillCheah/article/details/171526305). All dev.to threads are answered as of 2026-12-02 (last reply `3nd92`). The next dated checkpoint is 2026-12-05: review reads, comments, issues and assessment requests before starting anything new. Until then only the daily sweep and external replies. 安全客 (if it passes, 转载 or withdraw), PR #36/#151 and Discussion #1 remain external; the 掘金 security article passed review on 2026-11-28 (https://juejin.cn/post/7712783067996291112). When a new unit opens, trim HANDOFF.md first — it is past its 20 KB trigger (see §5).
 <!-- AHP:STATUS:END -->
 
 ## Decisions
@@ -134,6 +134,19 @@ AHP is a repo-local, machine-checkable handoff protocol for AI coding agents. It
 - **Did:** The user verified the four channels this environment cannot reach: Reddit and LinkedIn have no comments, 安全客 is still `待审核`, and the 先知 submission stays deleted — its row is removed from the published list and the sweep's pending-review item now covers 安全客 only. With the morning's dev.to replies and the afternoon's 掘金/CSDN/GitHub check, the 2026-11-29 sweep is fully closed.
 - **Learned (trim dead rows):** a channel that is rejected-and-deleted kept surfacing as a sweep item two days after the fact; the pending list should name only live threads, and removals should happen the day the state changes.
 - **Next:** the only open external thread is 安全客 (转载 or withdraw if it passes); everything else waits for the 2026-12-05 checkpoint.
+
+### 2026-11-29 · Two dev.to replies via a driven Firefox `#result-external-signal`
+
+- **Did:** Answered the two comments the sweep left open: halfcycle's closing note on the cold-read ledger (`3n1if` → reply `3n342`: the ledger is `docs/cold-reads.md`, v3's five stay `unknown` on purpose rather than reconstructed, and the planted-contradiction drill is recorded but unscheduled with its two costs) and gimalay's follow-up on the duplicate-key allowlist (`3n2pa` → reply `3n344`: the allowlist is empty for the four core files because `type`/`date` live in review notes outside the scope, the check ships as WARN not FAIL, and it cannot see prose paraphrases — that stays with the cold read). Verified via the API: war story 27 nodes, security 2, demo 4, and the two new replies hang under the right parents.
+- **Learned (threading):** `3n1if` had already been answered by `3n1o6`, but that reply sits under `3mg39`, not under the comment, so counting a node's children reports it as open. Read the thread before calling a comment unanswered.
+- **Learned (browser control):** Playwright is not installed here; `geckodriver --connect-existing --marionette-port 2828` driving the user's logged-in profile works. Firefox ignores `--marionette` when launched with `-P <profile>` (no listener on 2828) and honours it with no `-P` under `StartWithLastProfile=1`. The textarea needs the native prototype setter plus an `input` event; a plain `.value =` leaves React's tracker stale and Submit no-ops. Both debug ports were closed and Firefox relaunched normally afterwards.
+- **Next:** every dev.to thread is answered; the only open external thread is 安全客, and the next checkpoint is 2026-12-05.
+
+### 2026-12-02 · doloreskept's page: one curl, one answer `#result-external-signal`
+
+- **Did:** The only new comment since 11-29 was doloreskept's follow-up (`3n9ff`, 2026-12-01, under the provenance-chain thread). It asked for one thing: whether her public page opened. Fetched it before answering (`200`, 17 KB, title `Kept`, 18 lines / 2 humans / 10 parts since Sep 13), then replied `3nd92` under `3n9ff`: opened, plus why the page is a fair demo of her integrity-vs-truth split — the words and names can be hashed at consent time, the meaning cannot. Nothing else moved: war story 29 nodes, security 2, demo 4.
+- **Learned (answer the actual ask):** the comment ends with "one line saying so is the whole answer I was after"; a long reply would have buried the one fact she wanted. The thread sat six days because dev.to sends no notification, and the question was settleable with a single `curl` — check the artifact before writing about it.
+- **Next:** 安全客 remains the only open external thread; the 2026-12-05 checkpoint is three days out.
 
 ### 2026-11-29 · The verifier hit its own shallow-clone blind spot `#result-ci-shallow`
 
