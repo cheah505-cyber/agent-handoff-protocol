@@ -1,7 +1,7 @@
 ---
 handoff_version: "1"
 status: "COMPLETE"
-updated_at: "2026-12-07T09:08:00+0800"
+updated_at: "2026-12-07T09:12:00+0800"
 work_unit_id: "AHP-CONTENT-003"
 phase: "cn-demo-published"
 owner: "none"
@@ -18,7 +18,7 @@ acceptance: "Met on 2026-11-28: the Chinese demo is published on 掘金 (https:/
 blocked_by: "none"
 running_processes: "none"
 external_responsibilities: "user: report the 安全客 review outcome and publish 知乎; upstream: awesome-list PR #36 and #151"
-last_verified_at: "2026-12-07T09:08:00+0800"
+last_verified_at: "2026-12-07T09:12:00+0800"
 last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs sync --check"
 ---
 # HANDOFF — Agent Handoff Protocol
@@ -28,7 +28,7 @@ last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs s
 - Work unit: `AHP-CONTENT-003`
 - Phase: `cn-demo-published`
 - External responsibilities: 安全客 and 掘金 security reviews; 知乎 (user); PR #36/#151; assessment requests in Discussion #1.
-- **For the next agent**: read `AGENTS.md` → `INDEX.md` → `PROJECT.md` → this file. This unit is COMPLETE; open a new one rather than resuming it. The next dated checkpoint is **2026-12-05**.
+- **For the next agent**: read `AGENTS.md` → `INDEX.md` → `PROJECT.md` → this file. This unit is COMPLETE; open a new one rather than resuming it. The 2026-12-05 checkpoint date has passed and no new unit has been opened; until one is, only the daily sweep and external replies are required.
 ## 1. Last completed
 > Entries are newest-first and written on their date: names, counts, channel states and tenses describe that moment, not today. The present is §0 and §2.
 - 2026-12-07 · **Answered doloreskept's consent request.** Her `3no63` (2026-12-05) asked for an explicit yes to print "The page is the record, and the check can only guard the record." as entry nineteen on the Kept page, with the comment id and date, hashed at the moment of the yes. Replied `3o3fc` under `3no63`: yes, as written, with `3nd92` and 2026-12-02, hashed when she records it; "your call" and "my yes" are different, and the speaker keeps the last word. Counts after: war story 33 nodes, security 2, demo 4. Her follow-up `3o3fo` (00:37Z) reported entry nineteen live on the Kept page, hashed at 00:34Z; both pages were verified logged out (19 of 19 match; row 19 reads hashed at consent, yes 00:29:02Z in `3o3fc`) and answered `3o3gl`. Counts after: war story 35 nodes. Her next note `3o3h0` (01:05Z) supplied the mutant as a plain link; verified logged out (`1 of 19 do not match`, row 07 changed against both hashes, 18 green; the raw copy differs by one character, `arrive`→`arrivf`) and replied `3o3h6`. Counts after: war story 37 nodes. The other two articles had nothing new.
@@ -70,7 +70,7 @@ last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs s
 - 2026-11-25 · `AHP-CONTENT-002`: wrote `docs/agent-memory-attack-surface.md` (3315 Chinese characters, seven sections) for the security audience. First review by `deepseek/deepseek-flash`: verdict `fix-first`, ten findings. A diff-scoped re-review then found two of them still partial (a false assumption count in the sentence F8 was meant to fix, and a 19-vs-20 split left half-done — the stale 20 had already reached the 知乎 publish copies). Both are fixed; notes in `docs/reviews/2026-11-25-deepseek-flash.md` and `docs/reviews/2026-11-25-deepseek-flash-recheck.md`.
 - 2026-11-25 · Review triage closed two regressions and two false claims: the `docs`-is-a-file crash in `buildContext`, and the "三类真实发生过的失败" claim that cited files without that class. The war story's 22/15 numbers are now labelled a v0.1.0 snapshot (the published copies stay as they were).
 ## 2. Exact pause point
-- **dev.to is fully answered as of 2026-12-03**: war story 31 nodes, security 2, demo 4; the last reply is `3nfpl` under `3ndj2`. Comment checking is still manual (§4 item 0).
+- **dev.to is fully answered as of 2026-12-07**: war story 37 nodes, security 2, demo 4; the last reply is `3o3h6` under `3o3h0`. A fourth dev.to article (`5172883`, the shiftgate topic) exists on the same account; its threads are tracked by the shiftgate repository, not this one. Comment checking is still manual (§4 item 0).
 - Nothing is half-written. The Chinese demo is live on 掘金 and CSDN; the security article is live on CSDN **and on 掘金** (passed review 2026-11-28), and 安全客 is `待审核`.
 - **Published and verified**: 掘金 `7712966444408995874` (status 1, page renders the CTA) and CSDN `171526305`; the security article on 掘金 `7712783067996291112` (first like) and CSDN `171523055` (215 reads / 3 likes / 5 bookmarks on 2026-11-29). All carry the assessment CTA.
 - **The duplicate CSDN draft was deleted** (2026-11-28); `草稿箱` is 0. Do not re-import the article to edit it — that is how the draft was created. The live copy is `171526305`.
@@ -85,8 +85,8 @@ last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs s
 - Running processes: none.
 - Blocked by: none.
 ## 4. Next action & acceptance
-0. **Daily, before other work**: the manual sweep in `docs/publish-plan.md` → 留言维护 (dev.to ×3, Reddit, 掘金 ×2, CSDN ×2, LinkedIn, the 安全客/掘金 reviews, and Discussion #1). Reply by hand; no automation.
-0b. **2026-12-05 — the dated checkpoint.** Review reads, comments, issues and assessment requests. Only then decide whether to start the assessment outreach or add the third list. Before that date, the sweep is the only required work.
+0. **Daily, before other work**: the manual sweep in `docs/publish-plan.md` → 留言维护 (dev.to ×3 — the AHP articles only, Reddit, 掘金 ×2, CSDN ×2, LinkedIn, the 安全客/掘金 reviews, and Discussion #1). Reply by hand; no automation.
+0b. **The 2026-12-05 dated checkpoint has passed.** Review reads, comments, issues and assessment requests, then decide whether to start the assessment outreach or add the third list. Until a new unit opens, the sweep is the only required work.
 1. **If 安全客 passes**: the security article has been on CSDN since 2026-11-28; do not republish; ask for a 转载 line or withdraw.
 2. **~~If 掘金 passes the security article~~ — done 2026-11-28**: the review passed; `https://juejin.cn/post/7712783067996291112` is recorded in §6 and the published list.
 3. **PRs #36 and #151**: answer the maintainer's review if any; do not re-open or re-push if either is closed.
@@ -112,7 +112,7 @@ last_verified_command: "npm test && node bin/ahp.mjs check && node bin/ahp.mjs s
 - **A publish action can silently create a second article.** CSDN did exactly that when an edit went through the markdown importer. After every publish, check the article id and the article count in the management list, not just the success banner.
 - Tags are not applied by clicking a list item in some editors (dev.to, CSDN): the click must land on an autocomplete suggestion. Otherwise the platform silently picks its own tag — CSDN chose `arcgis` for an article about agent memory.
 - **The npm page is a snapshot, and external pages link to it.** A README claim edited after `v0.1.1` will not appear on npm until the next patch release; a page that cites the npm description then contradicts it. Re-check on the next release using the diff commands in §4 item 4b.
-- **`HANDOFF.md` has passed its trim trigger.** The self-audit set ~20 KB as the point where §1 history moves to `PROJECT.md`; the file is ~39 KB on 2026-11-29. Before opening a new unit, move release-era entries into `PROJECT.md` and keep §1 to what a takeover needs.
+- **`HANDOFF.md` has passed its trim trigger.** The self-audit set ~20 KB as the point where §1 history moves to `PROJECT.md`; the file is ~42 KB on 2026-12-07. Before opening a new unit, move release-era entries into `PROJECT.md` and keep §1 to what a takeover needs.
 ## 6. Last verification
 - 2026-12-07 · Harvest of the three dev.to articles: one unanswered node (`3no63`, 2026-12-05) out of 32 / 2 / 4. Posted `3o3fc` under parent `3no63` through the site's internal comment form (`POST /comments`; `/api/comments` answers 404) with the numeric parent id `1791559` read from the page's `data-comment-id`; the public API then showed 33 nodes with `3o3fc` under `3no63`. Chrome had no dev.to cookie at the start; the user logged in, and the reply went out through a copy of that profile. Local: `npm test` 28/28 (20 negative fixtures); `node bin/ahp.mjs sync --check` in sync; pre-commit `check` 11 PASS / 1 FAIL on the expected dirty-tree `GIT_STATE`, 12 PASS / 0 FAIL after the commit that carries this entry.
 - 2026-12-07 · Verification behind the second reply: the Kept page (`index.html`, 18,401 B) and its check page (`verify19.html`, 23,188 B) both returned `200` logged out; rendered in headless Chrome, the check reports `19 of 19 match` and row 19 `hashed at consent 7 Dec 2026 00:34:15Z · yes given 7 Dec 2026 00:29:02Z in 3o3fc` (sha256 `a76811b7…`). The mutated test copy was not linked and is not verified. Reply `3o3gl` verified through the API under parent `3o3fo`; counts after: war story 35, security 2, demo 4.
