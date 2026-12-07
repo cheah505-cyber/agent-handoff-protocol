@@ -6,7 +6,7 @@ AHP is a repo-local, machine-checkable handoff protocol for AI coding agents. It
 
 <!-- AHP:STATUS:START -->
 - Phase: cn-demo-published
-- Next: No work is required for AHP-CONTENT-003. The Chinese demo is live on 掘金 (https://juejin.cn/post/7712966444408995874) and CSDN (https://blog.csdn.net/WillCheah/article/details/171526305). All dev.to threads are answered as of 2026-12-03 (last reply `3nfpl`). The next dated checkpoint is 2026-12-05: review reads, comments, issues and assessment requests before starting anything new. Until then only the daily sweep and external replies. 安全客 (if it passes, 转载 or withdraw), PR #36/#151 and Discussion #1 remain external; the 掘金 security article passed review on 2026-11-28 (https://juejin.cn/post/7712783067996291112). When a new unit opens, trim HANDOFF.md first — it is past its 20 KB trigger (see §5).
+- Next: No work is required for AHP-CONTENT-003. The Chinese demo is live on 掘金 (https://juejin.cn/post/7712966444408995874) and CSDN (https://blog.csdn.net/WillCheah/article/details/171526305). All dev.to threads are answered as of 2026-12-07 (last reply `3o3fc`). The 2026-12-05 checkpoint passed; this session re-checked only the three dev.to articles — 掘金, CSDN, GitHub, Reddit and LinkedIn were not re-swept today. 安全客 (if it passes, 转载 or withdraw), PR #36/#151 and Discussion #1 remain external; the 掘金 security article passed review on 2026-11-28 (https://juejin.cn/post/7712783067996291112). When a new unit opens, trim HANDOFF.md first — it is past its 20 KB trigger (see §5).
 <!-- AHP:STATUS:END -->
 
 ## Decisions
@@ -147,6 +147,13 @@ AHP is a repo-local, machine-checkable handoff protocol for AI coding agents. It
 - **Did:** The only new comment since 11-29 was doloreskept's follow-up (`3n9ff`, 2026-12-01, under the provenance-chain thread). It asked for one thing: whether her public page opened. Fetched it before answering (`200`, 17 KB, title `Kept`, 18 lines / 2 humans / 10 parts since Sep 13), then replied `3nd92` under `3n9ff`: opened, plus why the page is a fair demo of her integrity-vs-truth split — the words and names can be hashed at consent time, the meaning cannot. Nothing else moved: war story 29 nodes, security 2, demo 4.
 - **Learned (answer the actual ask):** the comment ends with "one line saying so is the whole answer I was after"; a long reply would have buried the one fact she wanted. The thread sat six days because dev.to sends no notification, and the question was settleable with a single `curl` — check the artifact before writing about it.
 - **Next:** 安全客 remains the only open external thread; the 2026-12-05 checkpoint is three days out.
+
+### 2026-12-07 · A reader asked for the yes, not the permission `#result-external-signal`
+
+- **Did:** Harvested the three dev.to articles: one new node, `3no63` (2026-12-05) under `3nfpl` — doloreskept asked for explicit consent to print "The page is the record, and the check can only guard the record." as entry nineteen on the Kept page, with the comment id and date, hashed at the moment of the yes. Replied `3o3fc` under `3no63`: yes, as written, with `3nd92` and 2026-12-02, hashed when she records it; "your call" and "my yes" are different, and the speaker keeps the last word. Counts after: war story 33 nodes, security 2, demo 4.
+- **Learned (consent is a record, not a permission):** "your call, not a permission I get to grant" was true and still insufficient. A page whose one rule is that the speaker keeps the last word needs the speaker's own yes *in the record*; the earlier reply left the decision with her but gave her nothing to hash. The correct reply grants the quote, names the moment of consent, and leaves publication with her.
+- **Learned (posting mechanics):** the site's internal endpoint is `POST /comments` (form-encoded, `authenticity_token` from the reply form); `POST /api/comments` answers 404. The parent must be the numeric `data-comment-id` from the page (`3no63` → `1791559`), not the `id_code`. Public API verification is unchanged: the reply appears as a child of the target node.
+- **Next:** 安全客 remains the only open publication thread; the 2026-12-05 checkpoint has passed, and only dev.to was re-checked today.
 
 ### 2026-12-03 · doloreskept closed the loop `#result-external-signal`
 
