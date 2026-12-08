@@ -1,3 +1,9 @@
+> **已归档 — 迁移至 [Shiftgate](https://github.com/cheah505-cyber/shiftgate)。**
+>
+> 本仓库已归档，不再维护。协议以 Shiftgate Level 1 的形式继续存在：`npx shiftgate doctor` 做隔离检查，`shiftgate init` / `check` / `coldread` 提供交接契约。npm 包 `agent-handoff-cli` 已标记弃用，请改用 `shiftgate`。
+
+---
+
 # Agent Handoff Protocol (AHP)
 
 [![check](https://github.com/cheah505-cyber/agent-handoff-protocol/actions/workflows/check.yml/badge.svg)](https://github.com/cheah505-cyber/agent-handoff-protocol/actions/workflows/check.yml)

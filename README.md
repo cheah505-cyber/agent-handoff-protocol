@@ -1,3 +1,9 @@
+> **Archived — moved to [Shiftgate](https://github.com/cheah505-cyber/shiftgate).**
+>
+> This repository is archived and no longer maintained. The protocol continues as Shiftgate Level 1: `npx shiftgate doctor` for the isolation check, and `shiftgate init` / `shiftgate check` / `shiftgate coldread` for the handoff contract. The npm package `agent-handoff-cli` is deprecated in favour of `shiftgate`.
+
+---
+
 # Agent Handoff Protocol (AHP)
 
 **A machine-checkable handoff protocol for AI coding agents.** No chat history, no "I remember" — four files on disk, twelve read-only gates, and one cold read.
